@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://portfolio.viktohtimmy.workers.dev/sitemap.xml
+Sitemap: https://victorowolabi.com/sitemap.xml

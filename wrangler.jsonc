@@ -1,14 +1,23 @@
-// Cloudflare deploy config (Workers static assets).
-// "name" matches the existing site at portfolio.viktohtimmy.workers.dev,
-// so deploying REPLACES that site. Change the name to deploy alongside it instead.
+// Cloudflare deploy config (Workers static assets + a tiny redirect Worker).
+// The site lives at https://victorowolabi.com. worker/index.js redirects
+// www.victorowolabi.com and the old portfolio.viktohtimmy.workers.dev there.
 {
   "name": "portfolio",
   "compatibility_date": "2026-11-24",
+  "main": "worker/index.js",
+  // Kept on so old shared links still reach the Worker and get redirected.
   "workers_dev": true,
   // No per-version preview URLs: only the main address is public.
   "preview_urls": false,
+  "routes": [
+    { "pattern": "victorowolabi.com", "custom_domain": true },
+    { "pattern": "www.victorowolabi.com", "custom_domain": true }
+  ],
   "assets": {
     "directory": "./dist",
-    "not_found_handling": "404-page"
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    // Run the Worker on every request so the hostname redirect applies to all paths.
+    "run_worker_first": true
   }
 }
