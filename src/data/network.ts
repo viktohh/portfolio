@@ -42,7 +42,7 @@ export const nodes: NetNode[] = [
       summary: 'Segmented AWS VPCs connected back to on-prem over site-to-site VPN, locked down with security groups and NACLs and monitored with CloudWatch.',
       skills: ['AWS VPC', 'Transit Gateway', 'Site-to-Site VPN', 'Security groups', 'NACLs', 'CloudWatch'],
       proof: [
-        { text: 'SpatialNode — architect secure AWS environments (CTO)' },
+        { text: 'SpatialNode — architect secure AWS environments' },
         { text: 'Project: AWS Site-to-Site VPN & Monitoring' },
         { text: 'AWS Certified Solutions Architect — Associate' },
       ],
@@ -89,6 +89,7 @@ export const nodes: NetNode[] = [
         { text: 'Bitrix Resources — managed Cisco ASA policies for least-privilege access' },
         { text: 'Automated firewall rule reviews with Python & Bash — 50% less manual effort' },
         { text: 'CCNP Security (SCOR 350-701 + SDSI 300-745)' },
+        { text: 'Project: post-quantum IKEv2 (hybrid ML-KEM-768) tunnel through ASA NAT' },
       ],
     },
   },

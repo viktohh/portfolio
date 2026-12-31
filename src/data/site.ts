@@ -35,7 +35,7 @@ export type Job = {
 export const experience: Job[] = [
   {
     company: 'SpatialNode',
-    role: 'Chief Technology Officer',
+    role: 'Security Engineer',
     location: 'Remote',
     period: 'Jan 2026 — Present',
     points: [
@@ -80,6 +80,13 @@ export type Project = {
 };
 
 export const projects: Project[] = [
+  {
+    title: 'Post-Quantum (PQC) Enterprise Migration Lab',
+    context: 'Proxmox + EVE-NG home lab',
+    description:
+      'Harvest-now-decrypt-later defense: an IKEv2 site-to-site tunnel using hybrid X25519 + ML-KEM-768 (FIPS 203) on strongSwan 6.1, running through Cisco ASA NAT with post-quantum key exchange on every rekey. Adds a dual ECDSA / ML-DSA PKI, hybrid TLS 1.3 and SSH key exchange, and a crypto-inventory scanner, plus documented vendor gaps (Catalyst 8000v supports RFC 8784 PPK, not ML-KEM).',
+    tags: ['ML-KEM', 'ML-DSA', 'IKEv2', 'strongSwan', 'Cisco ASAv', 'Catalyst 8000v', 'OpenSSL 3.5', 'EVE-NG'],
+  },
   {
     title: 'On-Premises SOAR Pipeline',
     description:
@@ -149,6 +156,7 @@ export const skills: { group: string; items: string[] }[] = [
 // href = public Credly badge (verifiable by recruiters)
 export const certifications: { name: string; date: string; href?: string }[] = [
   { name: 'Cisco Certified Network Professional Security (CCNP Security)', date: 'Dec 2026', href: 'https://www.credly.com/badges/4dc90aa8-68fb-4924-bd6c-5652a4f7abe2/public_url' },
+  { name: 'Cisco Certified Specialist — Security Infrastructure Design (SDSI 300-745)', date: 'Dec 2026', href: 'https://www.credly.com/badges/e086a60e-5b05-435b-9de2-dae2eff491f3/public_url' },
   { name: 'Cisco Certified Specialist — Security Core (SCOR 350-701)', date: 'Nov 2026', href: 'https://www.credly.com/badges/4acd3130-91fc-4966-acb9-1608bb7c1b37/public_url' },
   { name: 'CompTIA Security+', date: 'Dec 2025', href: 'https://www.credly.com/badges/58c58a85-4da8-4495-9d8e-66cb7f608f28/public_url' },
   { name: 'AWS Certified Solutions Architect — Associate', date: 'Nov 2025', href: 'https://www.credly.com/badges/8bea1397-f63a-4839-92de-21b72b7fee42/public_url' },
