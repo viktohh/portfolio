@@ -42,7 +42,7 @@ export const nodes: NetNode[] = [
       summary: 'Segmented AWS VPCs connected back to on-prem over site-to-site VPN, locked down with security groups and NACLs and monitored with CloudWatch.',
       skills: ['AWS VPC', 'Transit Gateway', 'Site-to-Site VPN', 'Security groups', 'NACLs', 'CloudWatch'],
       proof: [
-        { text: 'SpatialNode — architect secure AWS environments' },
+        { text: 'SpatialNode — secure AWS network infrastructure across 8 platforms (VPC, PrivateLink, IAM)' },
         { text: 'Project: AWS Site-to-Site VPN & Monitoring' },
         { text: 'AWS Certified Solutions Architect — Associate' },
       ],
@@ -65,7 +65,6 @@ export const nodes: NetNode[] = [
       skills: ['AnyConnect RA-VPN', 'ZTNA', 'AAA', 'Identity-aware access'],
       proof: [
         { text: 'Project: Multi-Site Cisco Network (AnyConnect RA-VPN with AAA)' },
-        { text: 'SpatialNode — identity-aware, context-driven access policies' },
       ],
     },
   },
@@ -75,7 +74,7 @@ export const nodes: NetNode[] = [
       summary: 'Microsoft Entra ID as the cloud identity provider. Identity is the new perimeter: every access decision starts with who the user is, which device they are on, and the context of the request.',
       skills: ['Microsoft Entra ID', 'SSO', 'MFA', 'Zero Trust', 'Identity-aware policy'],
       proof: [
-        { text: 'SpatialNode — Zero Trust, identity-aware access across cloud workloads' },
+        { text: 'Training: Microsoft Entra ID (Udemy)' },
         { text: 'Speaker: Securing IoT Devices in Enterprise Networks (CCSC 2026)', href: '/projects/healthcare-iot-network/' },
       ],
     },
@@ -133,7 +132,7 @@ export const nodes: NetNode[] = [
       summary: 'The on-prem source of truth for users and groups. Group membership drives ISE authorization and VPN policy, and syncs up to Entra ID so cloud and on-prem share one identity.',
       skills: ['Active Directory', 'Entra Connect sync', 'Group-based policy', 'ISE integration'],
       proof: [
-        { text: 'Identity-aware access policies (SpatialNode, multi-site lab)' },
+        { text: 'Project: centralized AAA enforcement (multi-site lab)' },
       ],
     },
   },

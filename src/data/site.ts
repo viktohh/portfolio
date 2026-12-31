@@ -39,11 +39,9 @@ export const experience: Job[] = [
     location: 'Remote',
     period: 'Jan 2026 — Present',
     points: [
-      'Architect secure AWS environments with VPC segmentation, site-to-site VPN, security groups, and NACLs.',
-      'Apply Zero Trust principles — identity-aware, context-driven access policies and microsegmentation — across cloud workloads.',
-      'Build Python tooling to automate security validation, compliance verification, configuration checks, and vulnerability analysis across AWS.',
-      'Run security design reviews and vulnerability research to find network-level weaknesses, assess risk, and drive remediation.',
-      'Produce network diagrams, as-built documentation, and threat models that support design decisions and operational readiness.',
+      'Operate and secure AWS cloud network infrastructure across 8 geospatial and GeoAI platforms using VPC segmentation, PrivateLink, IAM, security groups, NACLs, and TLS/WAF controls.',
+      'Build Python automation to verify configurations, run compliance checks, and surface misconfigurations or network-level risks prior to deployment.',
+      'Partner with engineering teams on security design reviews, risk prioritization, preventive remediation guidance, and as-built technical documentation.',
     ],
   },
   {
