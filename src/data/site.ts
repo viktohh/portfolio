@@ -8,7 +8,7 @@ export const profile = {
     'I design and secure enterprise, multi-site, and AWS networks — firewall policy, segmentation, and Zero Trust access — and automate the boring parts with Python, Bash, and Ansible.',
   summary: [
     'Network Security Engineer with 4+ years securing enterprise, multi-site, and AWS environments through network design, firewall policy management, segmentation, and Zero Trust access control.',
-    'I automate security validation, configuration reviews, and compliance checks with Python, Bash, and Ansible. I hold an M.S. in Cybersecurity (GPA 3.90) from Saint Louis University and am currently pursuing CCNP Security.',
+    'I automate security validation, configuration reviews, and compliance checks with Python, Bash, and Ansible. I hold an M.S. in Cybersecurity (GPA 3.90) from Saint Louis University and am CCNP Security certified.',
   ],
   email: 'viktohtimmy@gmail.com',
   resume: '/Victor_Owolabi_Resume.pdf',
@@ -148,11 +148,11 @@ export const skills: { group: string; items: string[] }[] = [
 
 // href = public Credly badge (verifiable by recruiters)
 export const certifications: { name: string; date: string; href?: string }[] = [
+  { name: 'Cisco Certified Network Professional Security (CCNP Security)', date: 'Dec 2026', href: 'https://www.credly.com/badges/4dc90aa8-68fb-4924-bd6c-5652a4f7abe2/public_url' },
   { name: 'Cisco Certified Specialist — Security Core (SCOR 350-701)', date: 'Nov 2026', href: 'https://www.credly.com/badges/4acd3130-91fc-4966-acb9-1608bb7c1b37/public_url' },
   { name: 'CompTIA Security+', date: 'Dec 2025', href: 'https://www.credly.com/badges/58c58a85-4da8-4495-9d8e-66cb7f608f28/public_url' },
   { name: 'AWS Certified Solutions Architect — Associate', date: 'Nov 2025', href: 'https://www.credly.com/badges/8bea1397-f63a-4839-92de-21b72b7fee42/public_url' },
   { name: 'Cisco Certified Network Associate (CCNA)', date: 'Sep 2025', href: 'https://www.credly.com/badges/3e1be5f9-3861-43dc-9f92-890568aa6322/public_url' },
-  { name: 'CCNP Security (SDSI 300-745)', date: 'In progress' },
   { name: 'Udacity Cloud DevOps Nanodegree', date: '' },
   { name: 'Splunk eLearning', date: '' },
 ];

@@ -88,7 +88,7 @@ export const nodes: NetNode[] = [
       proof: [
         { text: 'Bitrix Resources — managed Cisco ASA policies for least-privilege access' },
         { text: 'Automated firewall rule reviews with Python & Bash — 50% less manual effort' },
-        { text: 'Cisco Certified Specialist — Security Core (SCOR 350-701)' },
+        { text: 'CCNP Security (SCOR 350-701 + SDSI 300-745)' },
       ],
     },
   },
